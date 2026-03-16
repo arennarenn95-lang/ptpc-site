@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>PTPC</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial, sans-serif; background:#000; color:white; min-height:100vh; display:flex; flex-direction:column;}
+
+/* NAVBAR */
+nav{display:flex; justify-content:space-between; align-items:center; padding:20px 40px; background:#000; border-bottom:1px solid #222; position:sticky; top:0; z-index:100;}
+.logo{font-size:20px; font-weight:bold;}
+.menu a{margin-left:25px; cursor:pointer; color:#aaa; text-decoration:none; font-weight:500;}
+.menu a:hover{color:white;}
+
+/* SECTIONS */
+.section{max-width:1100px; margin:auto; padding:60px 20px 40px 20px; text-align:center; background:#000; min-height:calc(100vh - 80px); display:flex; flex-direction:column; justify-content:flex-start;}
+
+/* PRODUCTS */
+.products{display:flex; justify-content:center; gap:40px; flex-wrap:wrap; margin-top:20px;}
+.product{background:#111; padding:30px; border-radius:18px; width:260px; text-align:center; transition:.3s; display:flex; flex-direction:column; justify-content:space-between; height:400px;}
+.product:hover{transform:translateY(-6px); border:1px solid #3a3a3a;}
+.product img{width:100%; border-radius:12px; margin-bottom:15px;}
+.price{margin:10px 0; color:#d1d1d1; font-weight:600;}
+
+/* BUTTONS */
+.btn{padding:12px 22px; border-radius:25px; display:inline-block; margin-top:15px; cursor:pointer; font-weight:600; transition:.2s; text-decoration:none;}
+.btn-purple{background:#d1d1d1; color:#000;} /* Hellgrau Button */
+.btn-purple:hover{background:#bfbfbf; transform:scale(1.05);}
+.btn-discord{background:#5865F2; color:white;} /* Discord bleibt blau */
+.btn-discord:hover{background:#4752c4; transform:scale(1.05);}
+
+/* FEATURE BOX */
+.feature-box{background:#111; padding:30px; border-radius:15px; width:220px; margin-bottom:20px;}
+
+/* INFO BOX */
+.info-box{background:#111; padding:30px; border-radius:15px; margin:20px 0; text-align:left; max-width:800px; margin-left:auto; margin-right:auto;}
+
+/* FOOTER */
+footer{text-align:center; padding:30px; color:#aaa; background:#1d1d1f; margin-top:auto;}
+
+/* PAGES */
+.page{display:none;}
+.active{display:flex; flex-direction:column;}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">PTPC</div>
+<div class="menu">
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('products')">Products</a>
+<a onclick="showPage('info')">Info</a>
+<a onclick="showPage('support')">Support</a>
+</div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section page active">
+<h1 style="font-size:60px;margin-bottom:15px;">PTPC</h1>
+<p style="font-size:20px;color:#aaa;margin-bottom:60px;">Premium Gaming Tools & Community</p>
+
+<div style="display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-bottom:60px;">
+<div class="feature-box">
+<h3>Performance</h3>
+<p style="color:#aaa;font-size:14px;">Optimierte Tools für maximale Stabilität und Geschwindigkeit.</p>
+</div>
+<div class="feature-box">
+<h3>Updates</h3>
+<p style="color:#aaa;font-size:14px;">Regelmäßige Updates sorgen für beste Performance.</p>
+</div>
+<div class="feature-box">
+<h3>Secure</h3>
+<p style="color:#aaa;font-size:14px;">Sichere Nutzung und stabile Systeme.</p>
+</div>
+<div class="feature-box">
+<h3>Community</h3>
+<p style="color:#aaa;font-size:14px;">Tritt der Discord Community bei und tausche dich aus.</p>
+</div>
+</div>
+
+<h2 style="margin-bottom:40px;">Community Stats</h2>
+<div style="display:flex;justify-content:center;gap:60px;flex-wrap:wrap;margin-bottom:60px;">
+<div>
+<h1>150+</h1>
+<p style="color:#aaa;">Active Users</p>
+</div>
+<div>
+<h1>24/7</h1>
+<p style="color:#aaa;">Support</p>
+</div>
+<div>
+<h1>99%</h1>
+<p style="color:#aaa;">Stability</p>
+</div>
+<div>
+<h1>2026</h1>
+<p style="color:#aaa;">Active Since</p>
+</div>
+</div>
+
+<h2 style="margin-bottom:30px;">Beliebte Produkte</h2>
+<div class="products">
+<div class="product">
+<img src="file:///C:/Users/enno2/Pictures/Screenshots/Screenshot%202026-03-16%20154515.png">
+<h3>Private Tool</h3>
+<div class="price">30€</div>
+<div class="btn btn-purple" onclick="showPage('product1')">Mehr Infos</div>
+</div>
+<div class="product">
+<img src="file:///C:/Users/enno2/Pictures/Screenshots/Screenshot%202026-03-16%20144228.png">
+<h3>Trigger Tool</h3>
+<div class="price">10€</div>
+<div class="btn btn-purple" onclick="showPage('product2')">Mehr Infos</div>
+</div>
+</div>
+
+<br><br>
+<div class="btn btn-purple" onclick="showPage('products')">Alle Produkte ansehen</div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="section page">
+<h2>Alle Produkte</h2>
+<div class="products">
+<div class="product">
+<img src="file:///C:/Users/enno2/Pictures/Screenshots/Screenshot%202026-03-16%20154515.png">
+<h3>Private Tool</h3>
+<div class="price">30€</div>
+<div class="btn btn-purple" onclick="showPage('product1')">Mehr Infos</div>
+</div>
+<div class="product">
+<img src="file:///C:/Users/enno2/Pictures/Screenshots/Screenshot%202026-03-16%20144228.png">
+<h3>Trigger Tool</h3>
+<div class="price">10€</div>
+<div class="btn btn-purple" onclick="showPage('product2')">Mehr Infos</div>
+</div>
+</div>
+</section>
+
+<!-- PRODUCT 1 PAGE -->
+<section id="product1" class="section page">
+<h2>Private Tool</h2>
+<img src="file:///C:/Users/enno2/Pictures/Screenshots/Screenshot%202026-03-16%20154515.png" style="width:300px;border-radius:10px;margin-bottom:20px;">
+<p style="margin:20px">Premium Tool mit stabiler Performance und vielen Features.</p>
+<div class="btn btn-purple" onclick="showPage('guide1')">Mit PayPal bezahlen</div>
+<br><br>
+<div class="btn btn-purple" onclick="showPage('products')">Zurück</div>
+</section>
+
+<!-- PRODUCT 2 PAGE -->
+<section id="product2" class="section page">
+<h2>Trigger Tool</h2>
+<img src="file:///C:/Users/enno2/Pictures/Screenshots/Screenshot%202026-03-16%20144228.png" style="width:300px;border-radius:10px;margin-bottom:20px;">
+<p style="margin:20px">Schnelles Tool für effiziente Reaktionen.</p>
+<div class="btn btn-purple" onclick="showPage('guide2')">Mit PayPal bezahlen</div>
+<br><br>
+<div class="btn btn-purple" onclick="showPage('products')">Zurück</div>
+</section>
+
+<!-- GUIDE 1 -->
+<section id="guide1" class="section page">
+<h1>Anleitung</h1>
+<div class="info-box">
+<p>
+PayPal Email:<br><b>nevenenno@gmail.com</b><br><br>
+1. 30€ senden<br>
+2. Family & Friends auswählen<br>
+3. Screenshot vom Payment machen<br>
+4. Proof per Discord senden
+</p>
+<div class="btn btn-discord" onclick="window.open('https://discord.gg/example')">Discord öffnen</div>
+</div>
+<div class="btn btn-purple" onclick="showPage('products')">Zurück</div>
+</section>
+
+<!-- GUIDE 2 -->
+<section id="guide2" class="section page">
+<h1>Anleitung</h1>
+<div class="info-box">
+<p>
+PayPal Email:<br><b>nevenenno@gmail.com</b><br><br>
+1. 10€ senden<br>
+2. Family & Friends auswählen<br>
+3. Screenshot vom Payment machen<br>
+4. Proof per Discord senden
+</p>
+<div class="btn btn-discord" onclick="window.open('https://discord.gg/example')">Discord öffnen</div>
+</div>
+<div class="btn btn-purple" onclick="showPage('products')">Zurück</div>
+</section>
+
+<!-- INFO -->
+<section id="info" class="section page">
+<h2 style="margin-bottom:40px;">Info</h2>
+
+<div style="display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-bottom:40px;">
+  <div class="info-box" style="flex:1;min-width:250px;">
+    <h3>Über PTPC</h3>
+    <p>PTPC bietet hochwertige digitale Tools speziell für FiveM Gaming Communities. Unsere Produkte sind stabil, sicher und leistungsstark.</p>
+  </div>
+  <div class="info-box" style="flex:1;min-width:250px;">
+    <h3>Warum PTPC?</h3>
+    <ul>
+      <li>Regelmäßige Updates</li>
+      <li>Sichere Nutzung ohne Risiko</li>
+      <li>24/7 Support via Discord</li>
+      <li>Community Austausch & Tipps</li>
+    </ul>
+  </div>
+</div>
+
+<div style="display:flex;justify-content:center;gap:30px;flex-wrap:wrap;">
+  <div class="info-box" style="flex:1;min-width:250px;">
+    <h3>Unsere Mission</h3>
+    <p>Wir wollen Gaming Tools bereitstellen, die zuverlässig, modern und benutzerfreundlich sind – für Einsteiger und Profis gleichermaßen.</p>
+  </div>
+  <div class="info-box" style="flex:1;min-width:250px;">
+    <h3>Community</h3>
+    <p>Werde Teil unserer Discord Community. Tausch dich aus, hilf anderen und bleib immer up-to-date.</p>
+    <div class="btn btn-discord" onclick="window.open('https://discord.gg/example')">Discord öffnen</div>
+  </div>
+</div>
+</section>
+
+<!-- SUPPORT -->
+<section id="support" class="section page">
+<h2>Support</h2>
+<div class="info-box">
+<p>Bei Fragen oder Problemen komm in unsere Discord Community. Dort bekommst du schnelle Hilfe von unserem Team und anderen Mitgliedern.</p>
+<div class="btn btn-discord" onclick="window.open('https://discord.gg/example')">Discord öffnen</div>
+</div>
+</section>
+
+<footer>
+© PTPC
+</footer>
+
+<script>
+function showPage(page){
+document.querySelectorAll(".page").forEach(p=>{p.classList.remove("active")})
+document.getElementById(page).classList.add("active")
+window.scrollTo(0,0)
+}
+</script>
+
+</body>
+</html>
